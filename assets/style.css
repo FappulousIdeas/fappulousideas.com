@@ -15,6 +15,8 @@
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
+img { max-width: 100%; height: auto; }
+body { overflow-x: hidden; }
 body { margin: 0; background: var(--milk); color: var(--coal); font: 17px/1.6 var(--text); }
 a { color: var(--coal); text-underline-offset: 3px; }
 
@@ -92,7 +94,7 @@ details[open] summary { margin-bottom: 6px; }
 @media (min-width: 640px) { .projects { grid-template-columns: 1fr 1fr; } }
 .project { background: #fff; border-radius: 14px; padding: var(--gap); display: flex; flex-direction: column; gap: 12px; }
 .project-head { display: flex; gap: 14px; align-items: center; }
-.project-head img { width: 64px; height: 64px; border-radius: 15px; box-shadow: 0 3px 12px rgba(36,35,33,.16); }
+.project-head img { width: 64px; height: 64px; flex: 0 0 64px; border-radius: 15px; box-shadow: 0 3px 12px rgba(36,35,33,.16); }
 .project-head h3 { margin: 0; font: 500 22px/1.2 var(--round); }
 .project-head small { font-size: 13px; font-weight: 600; opacity: .75; }
 .chips { display: flex; flex-wrap: wrap; gap: 8px; }
