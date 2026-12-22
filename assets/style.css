@@ -27,17 +27,17 @@ a { color: var(--coal); text-underline-offset: 3px; }
 .brand small { display: block; font-size: 9px; font-weight: 500; letter-spacing: .16em; line-height: 1.4; }
 .brand span { display: block; font: 500 23px/1.2 var(--round); }
 .top nav { display: flex; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }
-.top nav a { text-decoration: none; font-size: 15px; font-weight: 500; padding: 8px 12px; border-radius: 12px; min-height: 44px; display: inline-flex; align-items: center; }
+.top nav a { text-decoration: none; font-size: 15px; font-weight: 500; padding: 8px 14px; border-radius: 999px; min-height: 44px; display: inline-flex; align-items: center; }
 .top nav a:hover, .top nav a[aria-current] { background: rgba(246,245,240,.8); }
 
 main { max-width: 760px; margin: 0 auto; padding: 24px var(--gap) 48px; }
-h1 { font: 500 30px/1.2 var(--round); margin: 12px 0 8px; }
+h1 { font: 600 36px/1.15 var(--round); margin: 12px 0 8px; }
 h2 { font: 600 21px/1.3 var(--round); margin: 36px 0 8px; }
 h3 { font-size: 17px; margin: 22px 0 4px; }
 p, ul { margin: 0 0 12px; }
 
 /* Kacheln in den Blockfarben der App */
-.card { background: #fff; border-radius: 14px; padding: var(--gap); margin: var(--gap) 0; }
+.card { background: #fff; border-radius: 20px; padding: 20px; margin: var(--gap) 0; }
 .card.sage { background: rgba(141,167,150,.35); }
 .card.marine { background: rgba(126,155,173,.35); }
 .card.apricot { background: rgba(230,177,122,.4); }
@@ -55,7 +55,7 @@ p, ul { margin: 0 0 12px; }
   background: var(--coal); color: var(--milk) !important; text-decoration: none; font-weight: 600; font-size: 19px; }
 
 /* Häufige Fragen */
-details { background: #fff; border-radius: 14px; padding: 14px var(--gap); margin: 10px 0; }
+details { background: #fff; border-radius: 20px; padding: 16px 20px; margin: 10px 0; }
 summary { font-weight: 600; cursor: pointer; min-height: 28px; }
 details[open] summary { margin-bottom: 6px; }
 
@@ -65,39 +65,3 @@ details[open] summary { margin-bottom: 6px; }
 .bottom { background: var(--sand); border-top: 1px solid rgba(36,35,33,.12); padding: 14px var(--gap) calc(14px + env(safe-area-inset-bottom)); }
 .bottom-inner { max-width: 760px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 6px 18px; justify-content: center; font-size: 15px; font-weight: 500; }
 .bottom a { text-decoration: none; }
-
-/* Startseite */
-.hero { background: var(--sage); }
-.hero-inner { max-width: 760px; margin: 0 auto; padding: 40px var(--gap) 48px; }
-.hero h1 { font-size: 44px; margin: 6px 0 12px; }
-.hero .kicker { font-size: 11px; font-weight: 500; letter-spacing: .2em; }
-.blocks { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 28px 0 0; }
-.block { border-radius: 14px; padding: 14px; min-height: 92px; display: flex; flex-direction: column; justify-content: space-between; }
-.block b { font: 500 26px/1 var(--round); }
-.block small { font-size: 13px; font-weight: 600; }
-.block.berry { background: var(--berry); }
-.block.apricot { background: var(--apricot); }
-.block.marine { background: var(--marine); }
-.app { display: grid; grid-template-columns: 96px 1fr; gap: var(--gap); align-items: center; }
-.app img { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 4px 16px rgba(36,35,33,.18); }
-.app h2 { margin: 0 0 4px; font: 500 26px/1.2 var(--round); }
-.links { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: var(--gap); }
-@media (max-width: 480px) {
-  .hero h1 { font-size: 36px; }
-  .top nav { gap: 2px; flex-wrap: nowrap; }
-  .top nav a { padding: 8px 7px; font-size: 14px; }
-  .block b { font-size: 22px; }
-}
-
-/* Dachmarke: Projekt-Kacheln */
-.projects { display: grid; grid-template-columns: 1fr; gap: var(--gap); margin-top: var(--gap); }
-@media (min-width: 640px) { .projects { grid-template-columns: 1fr 1fr; } }
-.project { background: #fff; border-radius: 14px; padding: var(--gap); display: flex; flex-direction: column; gap: 12px; }
-.project-head { display: flex; gap: 14px; align-items: center; }
-.project-head img { width: 64px; height: 64px; flex: 0 0 64px; border-radius: 15px; box-shadow: 0 3px 12px rgba(36,35,33,.16); }
-.project-head h3 { margin: 0; font: 500 22px/1.2 var(--round); }
-.project-head small { font-size: 13px; font-weight: 600; opacity: .75; }
-.chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.chip { text-decoration: none; font-size: 15px; font-weight: 500; padding: 8px 14px; border-radius: 12px; background: rgba(141,167,150,.35); min-height: 40px; display: inline-flex; align-items: center; }
-.project.soon { background: transparent; border: 2px dashed var(--sand); justify-content: center; align-items: flex-start; }
-.project.soon h3 { font: 500 22px/1.2 var(--round); margin: 0; }
